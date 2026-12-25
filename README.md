@@ -1,4 +1,4 @@
-readme_content = """# Chatbot d'Orientation Scolaire - Pôle Développement Digital & IA
+"""# Chatbot d'Orientation Scolaire - Pôle Développement Digital & IA
 
 Ce projet implémente un chatbot intelligent d'orientation scolaire basé sur un réseau de neurones artificiels (Keras/TensorFlow) et du traitement du langage naturel (spaCy). Il aide les étudiants et futurs apprenants à découvrir les filières, compétences, programmes et métiers liés au pôle Développement Digital et IA.
 
