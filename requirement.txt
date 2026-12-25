@@ -1,0 +1,5 @@
+spacy
+pyspellchecker
+scikit-learn
+tensorflow
+numpy
